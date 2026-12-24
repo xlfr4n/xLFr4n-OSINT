@@ -1,21 +1,67 @@
-MIT License
+SPDX-License-Identifier: LicenseRef-xLFr4n-Proprietary
 
-Copyright (c) 2026 xLFr4n
+# AVISO DE PROPIEDAD INTELECTUAL Y CONDICIONES DE USO
+## ESPAÑOL
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+**© 2026 Francisco Calderón (xLFr4n). Todos los derechos reservados sobre los materiales originales de este repositorio cuya titularidad corresponda al autor.**
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+### 1. Alcance y titularidad
+Este aviso se aplica exclusivamente al código fuente, documentación, textos, diseños, interfaces, gráficos, recursos y demás materiales originales creados por Francisco Calderón (xLFr4n) e incorporados a este repositorio, en la medida en que sus derechos le correspondan. No atribuye al autor la titularidad de materiales de terceros ni de aportaciones cuya titularidad corresponda a otras personas.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+### 2. No se concede una licencia general
+La publicación, consulta o descarga de este repositorio no concede por sí misma una licencia para utilizar sus materiales originales fuera de los permisos que resulten obligatorios por ley o de los derechos limitados derivados de las condiciones de la plataforma GitHub. Salvo autorización previa, expresa y por escrito del titular, queda prohibido, en la medida permitida por la legislación aplicable, reproducir, copiar, modificar, adaptar, transformar, redistribuir, sublicenciar, publicar, poner a disposición fuera de los permisos de GitHub, integrar en otros productos o explotar comercialmente los materiales originales.
+
+### 3. Solicitud de autorización
+Cualquier persona u organización que desee utilizar, adaptar, integrar, redistribuir o explotar los materiales originales deberá solicitar autorización previa y obtenerla por escrito. La solicitud debe identificar el repositorio y los materiales, describir el uso previsto y especificar, cuando corresponda, el alcance, duración, territorio y finalidad comercial.
+
+Canal de contacto: **https://xlfr4n.github.io** — apartado **Contacto**.
+
+La ausencia de respuesta, la consulta del repositorio o la posibilidad técnica de descargar archivos no constituyen autorización.
+
+### 4. Materiales y derechos de terceros
+Las bibliotecas, dependencias, submódulos, marcas, nombres comerciales, logotipos, fuentes de datos, imágenes, tipografías y demás componentes de terceros quedan excluidos de este aviso y conservan sus propios titulares, avisos y licencias. Su uso debe cumplir las condiciones de sus respectivos propietarios. El archivo `NOTICE.md` identifica las excepciones conocidas de este repositorio; no sustituye la revisión de las licencias de cada dependencia o recurso.
+
+### 5. Repositorios públicos y condiciones de GitHub
+Cuando este repositorio sea público, las condiciones de servicio de GitHub conceden a otros usuarios determinados permisos limitados para visualizar y bifurcar (`fork`) el contenido a través de GitHub y mediante las funcionalidades de la plataforma. Este aviso no pretende eliminar ni modificar esos permisos contractuales. Cualquier permiso adicional o uso fuera de los derechos concedidos por GitHub requiere autorización independiente del titular.
+
+### 6. Versiones anteriores y licencias previas
+Esta política se aplica a los materiales originales en las versiones de este repositorio publicadas junto con este aviso y a las versiones posteriores, salvo que se indique expresamente otra cosa. No pretende retirar retroactivamente licencias válidamente concedidas para versiones anteriores. En particular, si una versión anterior se publicó bajo MIT u otra licencia, las copias obtenidas mientras esa licencia estaba vigente conservan los derechos concedidos por aquella licencia para esa versión.
+
+### 7. Idioma
+Este documento se ofrece en español e inglés. En caso de divergencia de interpretación entre ambas versiones, prevalecerá el texto en español.
+
+---
+
+# INTELLECTUAL PROPERTY NOTICE AND TERMS OF USE
+## ENGLISH
+
+**© 2026 Francisco Calderón (xLFr4n). All rights reserved in the original materials in this repository to the extent those rights belong to the author.**
+
+### 1. Scope and ownership
+This notice applies exclusively to source code, documentation, text, designs, interfaces, graphics, assets and other original materials created by Francisco Calderón (xLFr4n) and included in this repository, to the extent the relevant rights belong to him. It does not claim ownership of third-party materials or contributions owned by other persons.
+
+### 2. No general license is granted
+Publishing, viewing or downloading this repository does not, by itself, grant a license to use its original materials beyond rights required by law or the limited rights arising under GitHub's platform terms. Unless the rights holder has given prior, express written permission, and to the extent permitted by applicable law, you may not reproduce, copy, modify, adapt, transform, redistribute, sublicense, publish, make available outside the permissions granted by GitHub, incorporate into other products, or commercially exploit the original materials.
+
+### 3. Permission requests
+Any individual or organization wishing to use, adapt, integrate, redistribute or commercially exploit the original materials must request and obtain prior written authorization. The request should identify the repository and materials, describe the intended use and, where relevant, specify its scope, duration, territory and commercial purpose.
+
+Contact: **https://xlfr4n.github.io** — **Contact** section.
+
+No response, viewing the repository or the technical ability to download files constitutes permission.
+
+### 4. Third-party materials and rights
+Libraries, dependencies, submodules, trademarks, trade names, logos, data sources, images, fonts and other third-party components are excluded from this notice and remain subject to their respective owners, notices and licenses. Their use must comply with the applicable terms. The `NOTICE.md` file identifies known exceptions for this repository; it does not replace checking the licenses of each dependency or asset.
+
+### 5. Public repositories and GitHub terms
+When this repository is public, GitHub's Terms of Service grant other users certain limited rights to view and fork the content through GitHub and its platform functionality. This notice does not purport to remove or modify those contractual permissions. Any additional permission or use beyond the rights granted by GitHub requires separate authorization from the rights holder.
+
+### 6. Earlier versions and prior licenses
+This policy applies to original materials in versions of this repository published with this notice and in later versions, unless expressly stated otherwise. It does not purport to retroactively withdraw licenses validly granted for earlier versions. In particular, if an earlier version was published under MIT or another license, copies obtained while that license was in effect retain the rights granted by that license for that version.
+
+### 7. Language
+This document is provided in Spanish and English. In the event of any difference in interpretation between the two versions, the Spanish text shall prevail.
+
+---
+
+**License identifier:** `LicenseRef-xLFr4n-Proprietary` (custom, non-OSI-approved proprietary terms).
