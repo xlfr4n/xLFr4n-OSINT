@@ -1,67 +1,268 @@
 SPDX-License-Identifier: LicenseRef-xLFr4n-Proprietary
 
-# AVISO DE PROPIEDAD INTELECTUAL Y CONDICIONES DE USO
-## ESPAÑOL
+COPYRIGHT NOTICE AND PROPRIETARY TERMS
+AVISO DE DERECHOS DE AUTOR Y CONDICIONES PROPIETARIAS
 
-**© 2026 Francisco Calderón (xLFr4n). Todos los derechos reservados sobre los materiales originales de este repositorio cuya titularidad corresponda al autor.**
+Copyright © 2026 Francisco Calderón (xLFr4n).
+All rights reserved in original materials actually owned by the rights holder.
+Todos los derechos reservados sobre los materiales originales cuya titularidad corresponda al titular de los derechos.
 
-### 1. Alcance y titularidad
-Este aviso se aplica exclusivamente al código fuente, documentación, textos, diseños, interfaces, gráficos, recursos y demás materiales originales creados por Francisco Calderón (xLFr4n) e incorporados a este repositorio, en la medida en que sus derechos le correspondan. No atribuye al autor la titularidad de materiales de terceros ni de aportaciones cuya titularidad corresponda a otras personas.
+This is a custom proprietary rights notice. It is not an OSI-approved open-source license and grants no general permission to reuse the original materials.
+Este es un aviso propietario personalizado. No es una licencia de código abierto aprobada por OSI y no concede permiso general para reutilizar los materiales originales.
 
-### 2. No se concede una licencia general
-La publicación, consulta o descarga de este repositorio no concede por sí misma una licencia para utilizar sus materiales originales fuera de los permisos que resulten obligatorios por ley o de los derechos limitados derivados de las condiciones de la plataforma GitHub. Salvo autorización previa, expresa y por escrito del titular, queda prohibido, en la medida permitida por la legislación aplicable, reproducir, copiar, modificar, adaptar, transformar, redistribuir, sublicenciar, publicar, poner a disposición fuera de los permisos de GitHub, integrar en otros productos o explotar comercialmente los materiales originales.
+============================================================
+1. ESPAÑOL
+============================================================
 
-### 3. Solicitud de autorización
-Cualquier persona u organización que desee utilizar, adaptar, integrar, redistribuir o explotar los materiales originales deberá solicitar autorización previa y obtenerla por escrito. La solicitud debe identificar el repositorio y los materiales, describir el uso previsto y especificar, cuando corresponda, el alcance, duración, territorio y finalidad comercial.
+1. OBJETO, AUTORÍA Y TITULARIDAD
 
-Canal de contacto: **https://xlfr4n.github.io** — apartado **Contacto**.
+Este archivo se aplica únicamente a los materiales originales de este repositorio cuyos derechos de explotación pertenezcan legalmente a Francisco Calderón (xLFr4n), incluyendo, cuando corresponda, código fuente, documentación, textos, diseños, interfaces, elementos gráficos y otros recursos originales.
 
-La ausencia de respuesta, la consulta del repositorio o la posibilidad técnica de descargar archivos no constituyen autorización.
+La inclusión de un archivo en este repositorio no demuestra por sí sola su autoría ni su titularidad. Los materiales preexistentes, las contribuciones de terceros, los componentes de terceros y las obras sujetas a otras licencias quedan excluidos en la medida en que sus derechos no pertenezcan al titular.
 
-### 4. Materiales y derechos de terceros
-Las bibliotecas, dependencias, submódulos, marcas, nombres comerciales, logotipos, fuentes de datos, imágenes, tipografías y demás componentes de terceros quedan excluidos de este aviso y conservan sus propios titulares, avisos y licencias. Su uso debe cumplir las condiciones de sus respectivos propietarios. El archivo `NOTICE.md` identifica las excepciones conocidas de este repositorio; no sustituye la revisión de las licencias de cada dependencia o recurso.
+Se conservarán los avisos de copyright, autoría y licencia que acompañen a cada componente. Este documento no transfiere a xLFr4n derechos que pertenezcan a terceros.
 
-### 5. Repositorios públicos y condiciones de GitHub
-Cuando este repositorio sea público, las condiciones de servicio de GitHub conceden a otros usuarios determinados permisos limitados para visualizar y bifurcar (`fork`) el contenido a través de GitHub y mediante las funcionalidades de la plataforma. Este aviso no pretende eliminar ni modificar esos permisos contractuales. Cualquier permiso adicional o uso fuera de los derechos concedidos por GitHub requiere autorización independiente del titular.
+2. RESERVA DE DERECHOS Y AUSENCIA DE LICENCIA GENERAL
 
-### 6. Versiones anteriores y licencias previas
-Esta política se aplica a los materiales originales en las versiones de este repositorio publicadas junto con este aviso y a las versiones posteriores, salvo que se indique expresamente otra cosa. No pretende retirar retroactivamente licencias válidamente concedidas para versiones anteriores. En particular, si una versión anterior se publicó bajo MIT u otra licencia, las copias obtenidas mientras esa licencia estaba vigente conservan los derechos concedidos por aquella licencia para esa versión.
+Los materiales originales cubiertos por este aviso son propietarios. Se reservan todos los derechos de explotación que correspondan legalmente a su titular.
 
-### 7. Idioma
-Este documento se ofrece en español e inglés. En caso de divergencia de interpretación entre ambas versiones, prevalecerá el texto en español.
+Salvo los permisos limitados que resulten de la ley aplicable, de las condiciones de GitHub o de una autorización escrita específica, no se concede una licencia general para reproducir, copiar, modificar, adaptar, transformar, crear obras derivadas, distribuir, publicar, sublicenciar, poner a disposición, integrar en otros productos o explotar comercialmente los materiales originales.
 
----
+Cualquier permiso adicional debe constar en una autorización previa, expresa y por escrito emitida por el titular de los derechos correspondientes. El silencio, la ausencia de respuesta, la consulta del repositorio o la posibilidad técnica de descargar archivos no constituyen autorización.
 
-# INTELLECTUAL PROPERTY NOTICE AND TERMS OF USE
-## ENGLISH
+Este apartado no prohíbe actos que estén permitidos por normas imperativas o excepciones legales aplicables, ni derechos que GitHub conceda expresamente en sus condiciones.
 
-**© 2026 Francisco Calderón (xLFr4n). All rights reserved in the original materials in this repository to the extent those rights belong to the author.**
+3. LÍMITES LEGALES APLICABLES A PROGRAMAS DE ORDENADOR
 
-### 1. Scope and ownership
-This notice applies exclusively to source code, documentation, text, designs, interfaces, graphics, assets and other original materials created by Francisco Calderón (xLFr4n) and included in this repository, to the extent the relevant rights belong to him. It does not claim ownership of third-party materials or contributions owned by other persons.
+Nada en este aviso pretende eliminar los límites y excepciones previstos en la legislación aplicable.
 
-### 2. No general license is granted
-Publishing, viewing or downloading this repository does not, by itself, grant a license to use its original materials beyond rights required by law or the limited rights arising under GitHub's platform terms. Unless the rights holder has given prior, express written permission, and to the extent permitted by applicable law, you may not reproduce, copy, modify, adapt, transform, redistribute, sublicense, publish, make available outside the permissions granted by GitHub, incorporate into other products, or commercially exploit the original materials.
+En particular, respecto de programas de ordenador, se tendrá en cuenta el artículo 100 del texto refundido de la Ley de Propiedad Intelectual española (Real Decreto Legislativo 1/1996, de 12 de abril), en su redacción vigente y dentro de su ámbito:
 
-### 3. Permission requests
-Any individual or organization wishing to use, adapt, integrate, redistribute or commercially exploit the original materials must request and obtain prior written authorization. The request should identify the repository and materials, describe the intended use and, where relevant, specify its scope, duration, territory and commercial purpose.
+a) El artículo 100.1 contempla, salvo disposición contractual en contrario, la reproducción o transformación —incluida la corrección de errores— que sea necesaria para que un usuario legítimo utilice el programa conforme a su finalidad propuesta.
 
-Contact: **https://xlfr4n.github.io** — **Contact** section.
+b) El artículo 100.2 establece que no puede impedirse contractualmente la realización de una copia de seguridad por quien tenga derecho a utilizar el programa cuando sea necesaria para dicha utilización.
 
-No response, viewing the repository or the technical ability to download files constitutes permission.
+c) El artículo 100.3 permite al usuario legítimo observar, estudiar o verificar el funcionamiento del programa durante operaciones que tenga derecho a realizar, para determinar las ideas y principios implícitos en sus elementos.
 
-### 4. Third-party materials and rights
-Libraries, dependencies, submodules, trademarks, trade names, logos, data sources, images, fonts and other third-party components are excluded from this notice and remain subject to their respective owners, notices and licenses. Their use must comply with the applicable terms. The `NOTICE.md` file identifies known exceptions for this repository; it does not replace checking the licenses of each dependency or asset.
+d) Los apartados 100.5 y 100.6 contemplan una excepción limitada de reproducción del código y traducción de su forma cuando sea indispensable para obtener información necesaria para la interoperabilidad de un programa creado independientemente. Se deben cumplir todos los requisitos legales, entre ellos que los actos los realice una persona legitimada, que la información no esté ya fácilmente disponible y que solo se utilicen las partes necesarias. La información obtenida solo puede utilizarse y comunicarse dentro de los límites previstos legalmente y no puede utilizarse para desarrollar, producir o comercializar un programa sustancialmente similar en su expresión ni para otros actos infractores.
 
-### 5. Public repositories and GitHub terms
-When this repository is public, GitHub's Terms of Service grant other users certain limited rights to view and fork the content through GitHub and its platform functionality. This notice does not purport to remove or modify those contractual permissions. Any additional permission or use beyond the rights granted by GitHub requires separate authorization from the rights holder.
+e) El artículo 100.7 exige interpretar esas disposiciones sin perjudicar injustificadamente los intereses legítimos del titular ni la explotación normal del programa.
 
-### 6. Earlier versions and prior licenses
-This policy applies to original materials in versions of this repository published with this notice and in later versions, unless expressly stated otherwise. It does not purport to retroactively withdraw licenses validly granted for earlier versions. In particular, if an earlier version was published under MIT or another license, copies obtained while that license was in effect retain the rights granted by that license for that version.
+La referencia anterior es informativa y no sustituye la consulta del texto legal vigente ni determina por sí sola cómo se aplica a un caso concreto. Texto oficial: https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930
 
-### 7. Language
-This document is provided in Spanish and English. In the event of any difference in interpretation between the two versions, the Spanish text shall prevail.
+4. SOLICITUD Y CONCESIÓN DE AUTORIZACIONES
 
----
+Toda persona, empresa u organización que desee utilizar materiales originales fuera de los permisos legales o de plataforma deberá solicitar y obtener autorización previa, expresa y por escrito del titular de los derechos correspondientes.
 
-**License identifier:** `LicenseRef-xLFr4n-Proprietary` (custom, non-OSI-approved proprietary terms).
+La solicitud debe identificar, como mínimo:
+- el repositorio y los archivos o materiales solicitados;
+- el uso previsto y los actos que se desean realizar;
+- si existe finalidad comercial;
+- el territorio, duración, alcance y destinatarios previstos;
+- las modificaciones, redistribución o integración que se proponen.
+
+Canal de autorización:
+Correo: xlfr4n@proton.me
+Portfolio: https://xlfr4n.github.io
+Apartado: Contacto
+
+Una autorización solo será válida cuando sea expresa, verificable y emitida por quien tenga facultad para conceder los derechos solicitados. Una conversación informal o el silencio no amplían por sí mismos los permisos legales o de GitHub.
+
+5. CONTRIBUCIONES Y COLABORACIONES
+
+No se solicitan ni se aceptan contribuciones de código, diseños, documentación o recursos externos por defecto. No envíes un pull request ni incorpores contenido a una rama del titular sin invitación o autorización previa por escrito.
+
+Una propuesta, issue, pull request o mensaje no transfiere automáticamente la titularidad de los derechos de autor al titular del repositorio. Antes de integrar una contribución externa deberá existir un acuerdo escrito independiente que identifique la aportación y establezca expresamente los derechos concedidos, su alcance, duración, territorio y, en su caso, contraprestación o cesión de derechos de explotación.
+
+A falta de dicho acuerdo, la contribución podrá rechazarse o cerrarse sin integrarse. Los derechos morales y de explotación que correspondan al colaborador o a terceros se respetarán conforme a la ley y a cualquier acuerdo válido.
+
+Las condiciones de GitHub relativas al contenido que un usuario añade a un repositorio también pueden ser aplicables; este aviso no las sustituye ni las modifica.
+
+6. COMPONENTES Y LICENCIAS DE TERCEROS
+
+Las bibliotecas, frameworks, dependencias, submódulos, servicios, APIs, marcas, logotipos, fuentes de datos, imágenes, tipografías, modelos, paquetes y otros componentes de terceros no quedan sometidos a la reserva propietaria de xLFr4n salvo en la medida en que el titular sea también titular de derechos sobre una aportación original separable.
+
+Cada componente conserva su autoría, titularidad, avisos y licencia. Si una licencia de terceros exige conservar avisos, atribuir autoría, ofrecer código fuente, facilitar una licencia compatible o cumplir otras obligaciones, dichas condiciones prevalecerán para el componente cubierto.
+
+Cuando exista conflicto entre este aviso y una licencia válida de terceros, se aplicará la licencia de terceros a su componente. El inventario específico de este repositorio se encuentra en THIRD_PARTY_NOTICES.md. La ausencia de una entrada en ese inventario no demuestra titularidad ni ausencia de restricciones.
+
+7. CONDICIONES DE GITHUB: REPOSITORIOS PÚBLICOS Y PRIVADOS
+
+Este aviso no modifica las condiciones contractuales de GitHub ni los permisos que dichas condiciones conceden.
+
+7.1. Repositorios públicos
+Al hacer público un repositorio, el titular acepta los permisos que los Términos de Servicio de GitHub conceden a otros usuarios para visualizar y bifurcar (fork) el contenido a través de las funcionalidades de GitHub. Las condiciones de GitHub también regulan el acceso y uso lícito del contenido público por terceros. Por tanto, este aviso no puede impedir la visualización, el acceso lícito ni los forks permitidos por GitHub, ni garantiza que un repositorio público impida toda reutilización fuera de la plataforma.
+
+La licencia que el titular concede a GitHub para prestar, desarrollar y mejorar el servicio incluye los derechos de alojamiento, almacenamiento, archivo, análisis, indexación, visualización y copia que describen los Términos de Servicio. La sección D.4 de dichos términos incluye el uso de contenido público para desarrollar, entrenar y mejorar funciones y modelos de IA de GitHub y sus afiliados. La sección D.5 regula los permisos de otros usuarios para utilizar, mostrar y reproducir contenido mediante las funcionalidades de GitHub.
+
+7.2. Repositorios privados
+La visibilidad privada restringe el acceso a las personas autorizadas por el propietario y a quienes deban tener acceso conforme a las condiciones de GitHub. El propietario controla los permisos de acceso. GitHub trata el contenido de repositorios privados como confidencial y limita el acceso de su personal a las circunstancias recogidas en la sección E.3 de sus Términos de Servicio.
+
+Según esa sección, GitHub no utilizará de otro modo el contenido privado para desarrollar o mejorar el servicio. Si el propietario proporciona contenido privado como entrada (Input) a una función de IA, se aplicarán las condiciones de esa función y la posibilidad de exclusión prevista en la sección J.3. La exclusión de J.3 se refiere a esas entradas y salidas y no elimina los derechos generales que GitHub recibe bajo otras secciones.
+
+7.3. Condiciones contractuales y cambios
+Las condiciones de GitHub pueden modificarse. Se aplicará la versión vigente que corresponda a la cuenta y al servicio en cada momento. Este documento no concede ni retira permisos a GitHub, no sustituye sus controles de privacidad y no garantiza que eliminar contenido retire copias o forks que otros usuarios hayan conservado conforme a sus derechos.
+
+Términos oficiales: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
+Si el objetivo es impedir que terceros accedan al código fuente, la medida eficaz es mantener el repositorio privado y limitar colaboradores, tokens, aplicaciones y permisos. Un archivo LICENSE no convierte un repositorio público en privado.
+
+8. VERSIONES ANTERIORES Y LICENCIAS PREVIAS
+
+Este aviso rige los materiales originales en las versiones publicadas con él y en versiones posteriores, salvo que se indique expresamente otra condición.
+
+No revoca retroactivamente licencias válidamente concedidas para versiones anteriores. En particular, las copias obtenidas cuando una versión se encontraba publicada bajo MIT u otra licencia conservan los permisos que esa licencia concedió para dicha versión, con sujeción a sus términos. Esta reserva tampoco extingue derechos válidamente adquiridos por terceros.
+
+9. AUSENCIA DE GARANTÍAS Y RESPONSABILIDAD
+
+En la medida permitida por la legislación aplicable, los materiales originales se ofrecen TAL CUAL y SEGÚN DISPONIBILIDAD, sin garantía expresa o implícita de comerciabilidad, idoneidad para un fin particular, exactitud, disponibilidad, ausencia de errores, ausencia de vulnerabilidades o no infracción.
+
+Salvo acuerdo escrito independiente, el titular no asume obligación de soporte, mantenimiento, actualización, asistencia, compatibilidad o continuidad del servicio.
+
+En la máxima medida permitida por la ley, el titular no será responsable de daños indirectos, incidentales, especiales o consecuenciales, pérdida de beneficios, datos, actividad o interrupciones derivados del uso o imposibilidad de uso de los materiales.
+
+Nada en este apartado excluye o limita responsabilidad que no pueda excluirse o limitarse legalmente, ni derechos irrenunciables de consumidores o usuarios ni responsabilidades derivadas de dolo, culpa grave u otros supuestos en los que la ley impida tal limitación.
+
+10. LEGISLACIÓN APLICABLE Y JURISDICCIÓN
+
+Este aviso se interpretará conforme a la legislación española y, cuando proceda, al Derecho de la Unión Europea.
+
+Las controversias se someterán a los juzgados y tribunales españoles que resulten competentes conforme a las normas imperativas de jurisdicción y competencia aplicables. Esta disposición no pretende alterar fueros imperativos, normas de Derecho internacional privado ni derechos de consumidores y usuarios que no puedan renunciarse.
+
+11. IDIOMA Y VERSIÓN
+
+Este documento se publica en español e inglés. En caso de divergencia de interpretación, prevalecerá la versión española, sin perjuicio de las normas imperativas aplicables.
+
+============================================================
+2. ENGLISH
+============================================================
+
+1. PURPOSE, AUTHORSHIP AND OWNERSHIP
+
+This file applies only to original materials in this repository whose exploitation rights are legally owned by Francisco Calderón (xLFr4n), including, where applicable, source code, documentation, text, designs, interfaces, graphical elements and other original assets.
+
+The inclusion of a file in this repository does not by itself establish its authorship or ownership. Pre-existing materials, third-party contributions, third-party components and works governed by other licenses are excluded to the extent their rights are not owned by the rights holder.
+
+Copyright, authorship and license notices accompanying each component must be preserved. This document does not transfer to xLFr4n any rights belonging to third parties.
+
+2. RESERVATION OF RIGHTS AND NO GENERAL LICENSE
+
+The original materials covered by this notice are proprietary. All exploitation rights legally belonging to the rights holder are reserved.
+
+Except for limited permissions arising under applicable law, GitHub's terms or a specific written authorization, no general license is granted to reproduce, copy, modify, adapt, transform, create derivative works, distribute, publish, sublicense, make available, integrate into other products or commercially exploit the original materials.
+
+Any additional permission must be set out in prior, express written authorization issued by the relevant rights holder. Silence, failure to respond, viewing the repository or the technical ability to download files does not constitute authorization.
+
+This section does not prohibit acts permitted by mandatory law or applicable statutory exceptions, or rights expressly granted by GitHub.
+
+3. STATUTORY LIMITATIONS APPLICABLE TO COMPUTER PROGRAMS
+
+Nothing in this notice purports to remove limitations or exceptions established by applicable law.
+
+In particular, for computer programs, Article 100 of the Spanish Intellectual Property Law (Royal Legislative Decree 1/1996 of 12 April), as currently in force and within its scope, is taken into account:
+
+a) Article 100.1 addresses reproduction or transformation, including error correction, that is necessary for a legitimate user's use of the program in accordance with its intended purpose, unless a contractual provision provides otherwise.
+
+b) Article 100.2 provides that a backup copy by a person entitled to use the program may not be contractually prohibited insofar as it is necessary for that use.
+
+c) Article 100.3 allows a legitimate user to observe, study or verify the program's functioning during operations they are entitled to perform, in order to determine the ideas and principles underlying its elements.
+
+d) Articles 100.5 and 100.6 provide a limited exception for reproducing code and translating its form where indispensable to obtain information necessary for interoperability of an independently created program. All statutory requirements must be met, including that the acts are carried out by an authorized person, that the necessary information is not already readily available, and that only the parts necessary for interoperability are used. The information obtained may only be used and disclosed within the statutory limits and may not be used to develop, produce or market a program substantially similar in its expression or for any other infringing act.
+
+e) Article 100.7 requires these provisions to be interpreted so as not to unjustifiably prejudice the rights holder's legitimate interests or the normal exploitation of the computer program.
+
+This summary is informational and does not replace checking the current statutory text or determine how the law applies to a particular case. Official text: https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930
+
+4. PERMISSION REQUESTS AND AUTHORIZATIONS
+
+Any individual, company or organization wishing to use original materials beyond permissions granted by law or the platform must request and obtain prior, express written authorization from the relevant rights holder.
+
+A request must identify at least:
+- the repository and the files or materials concerned;
+- the intended use and acts to be performed;
+- whether the use is commercial;
+- the proposed territory, duration, scope and recipients;
+- any proposed modification, redistribution or integration.
+
+Authorization channel:
+Email: xlfr4n@proton.me
+Portfolio: https://xlfr4n.github.io
+Section: Contact
+
+An authorization is valid only when it is express, verifiable and issued by a person entitled to grant the requested rights. Informal conversation or silence does not by itself expand permissions granted by law or GitHub.
+
+5. CONTRIBUTIONS AND EXTERNAL COLLABORATION
+
+External contributions of code, designs, documentation or assets are not solicited or accepted by default. Do not submit a pull request or add content to a branch controlled by the rights holder without prior written invitation or authorization.
+
+A proposal, issue, pull request or message does not automatically transfer copyright ownership to the repository owner. Before any external contribution is incorporated, a separate written agreement must identify the contribution and expressly set out the rights granted, their scope, duration, territory and, where applicable, compensation or assignment of exploitation rights.
+
+Without such an agreement, the contribution may be rejected or closed without being incorporated. The moral and exploitation rights belonging to the contributor or third parties shall be respected under applicable law and any valid agreement.
+
+GitHub terms concerning content a user adds to a repository may also apply; this notice does not replace or modify them.
+
+6. THIRD-PARTY COMPONENTS AND LICENSES
+
+Libraries, frameworks, dependencies, submodules, services, APIs, trademarks, logos, data sources, images, fonts, models, packages and other third-party components are not covered by xLFr4n's proprietary reservation except to the extent the rights holder also owns rights in a separable original contribution.
+
+Each component retains its authorship, ownership, notices and license. If a third-party license requires preservation of notices, attribution, source-code availability, compatible licensing or other obligations, those terms govern the covered component.
+
+Where this notice conflicts with a valid third-party license, the third-party license governs its component. The repository-specific inventory is in THIRD_PARTY_NOTICES.md. Absence of an entry in that inventory does not establish ownership or absence of restrictions.
+
+7. GITHUB TERMS: PUBLIC AND PRIVATE REPOSITORIES
+
+This notice does not amend GitHub's contractual terms or the permissions granted by those terms.
+
+7.1. Public repositories
+By making a repository public, the rights holder accepts the permissions GitHub's Terms of Service grant other users to view and fork the content through GitHub functionality. GitHub's terms also govern third parties' lawful access to and use of public content. Accordingly, this notice cannot prevent viewing, lawful access or forks permitted by GitHub, and does not guarantee that a public repository prevents all reuse outside the platform.
+
+The license granted by the rights holder to GitHub to provide, develop and improve the service includes hosting, storage, archiving, analysis, indexing, display and copying rights described in the Terms of Service. Section D.4 of those terms includes use of public content to develop, train and improve GitHub and affiliate AI features and models. Section D.5 governs other users' permissions to use, display and reproduce content through GitHub functionality.
+
+7.2. Private repositories
+Private visibility restricts access to people authorized by the owner and others who must have access under GitHub's terms. The owner controls access permissions. GitHub treats private repository content as confidential and limits staff access to the circumstances listed in Section E.3 of its Terms of Service.
+
+Under that section, GitHub will not otherwise use private repository content to develop or improve the service. If the owner provides private content as Input to an AI Feature, the terms of that feature and the opt-out described in Section J.3 may apply. The J.3 opt-out concerns those Inputs and Outputs and does not remove the general rights GitHub receives under other sections.
+
+7.3. Contractual terms and changes
+GitHub's terms may change. The version applicable to the account and service at the relevant time shall govern. This document does not grant or withdraw permissions from GitHub, replace its privacy controls or guarantee that removing content removes copies or forks other users have retained under their rights.
+
+Official terms: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
+If the goal is to prevent third parties from accessing source code, the effective measure is to keep the repository private and limit collaborators, tokens, applications and permissions. A LICENSE file does not make a public repository private.
+
+8. PREVIOUS VERSIONS AND PRIOR LICENSES
+
+This notice governs original materials in versions published with it and later versions, unless a different condition is expressly stated.
+
+It does not retroactively revoke licenses validly granted for previous versions. In particular, copies obtained while a version was published under MIT or another license retain the permissions granted by that license for that version, subject to its terms. This reservation also does not extinguish rights validly acquired by third parties.
+
+9. DISCLAIMER OF WARRANTIES AND LIABILITY
+
+To the extent permitted by applicable law, the original materials are provided AS IS and AS AVAILABLE, without express or implied warranties of merchantability, fitness for a particular purpose, accuracy, availability, absence of errors, absence of vulnerabilities or non-infringement.
+
+Unless separately agreed in writing, the rights holder has no obligation to provide support, maintenance, updates, assistance, compatibility or service continuity.
+
+To the maximum extent permitted by law, the rights holder shall not be liable for indirect, incidental, special or consequential damages, loss of profits, data, business or interruptions arising from use or inability to use the materials.
+
+Nothing in this section excludes or limits liability that cannot legally be excluded or limited, non-waivable consumer or user rights, or liability arising from wilful misconduct, gross negligence or other circumstances where the law prohibits such limitation.
+
+10. GOVERNING LAW AND JURISDICTION
+
+This notice shall be interpreted in accordance with Spanish law and, where applicable, European Union law.
+
+Disputes shall be submitted to the Spanish courts having jurisdiction under the applicable mandatory rules on jurisdiction and venue. This provision does not purport to alter mandatory venues, private international law rules or consumer and user rights that cannot be waived.
+
+11. LANGUAGE AND VERSION
+
+This document is published in Spanish and English. In the event of any difference in interpretation, the Spanish version shall prevail, without prejudice to mandatory applicable law.
+
+============================================================
+LICENSE IDENTIFIER
+============================================================
+
+LicenseRef-xLFr4n-Proprietary
+
+Custom proprietary rights notice.
+Not an OSI-approved open-source license.
+
+Copyright © 2026 Francisco Calderón (xLFr4n).
