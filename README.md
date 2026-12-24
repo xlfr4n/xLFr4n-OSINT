@@ -221,8 +221,8 @@ The project is intended for lawful public-source research, defensive security wo
 
 ---
 
-## Licencia y propiedad intelectual / License & intellectual property
+## Propiedad intelectual y autorizaciones / Intellectual property and permissions
 
-**ES:** Los materiales originales de este proyecto creados por xLFr4n son propietarios. Todos los derechos reservados. No se concede una licencia general de uso, modificación, redistribución o explotación comercial. Para solicitar autorización, visita https://xlfr4n.github.io y utiliza el apartado **Contacto**. Consulta [LICENSE](LICENSE) y [NOTICE](NOTICE.md); los componentes de terceros conservan sus propias licencias.
+**ES:** Los materiales originales de este proyecto cuyos derechos pertenezcan a Francisco Calderón (xLFr4n) son propietarios. No se concede una licencia general de reutilización. Antes de cualquier uso que exceda los permisos de GitHub, las excepciones legales o las licencias de terceros, solicita autorización expresa y escrita en **xlfr4n@proton.me** o mediante el apartado **Contacto** de https://xlfr4n.github.io. Consulta [LICENSE](LICENSE), [NOTICE](NOTICE.md) y [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Los componentes de terceros conservan sus propias licencias.
 
-**EN:** Original project materials created by xLFr4n are proprietary. All rights reserved. No general license is granted for use, modification, redistribution or commercial exploitation. To request permission, visit https://xlfr4n.github.io and use the **Contact** section. See [LICENSE](LICENSE) and [NOTICE](NOTICE.md); third-party components remain under their own licenses.
+**EN:** Original materials in this project whose rights belong to Francisco Calderón (xLFr4n) are proprietary. No general reuse license is granted. Before any use beyond GitHub permissions, statutory exceptions or third-party licenses, request express written authorization at **xlfr4n@proton.me** or through the **Contact** section at https://xlfr4n.github.io. See [LICENSE](LICENSE), [NOTICE](NOTICE.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Third-party components retain their own licenses.
