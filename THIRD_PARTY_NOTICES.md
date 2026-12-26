@@ -1,7 +1,7 @@
 # THIRD-PARTY NOTICES
 ## Inventario de componentes externos — xLFr4n / OSINT
 
-**Fecha de revisión:** 24 de diciembre de 2026  
+**Fecha de revisión:** 26 de diciembre de 2026  
 **Rama revisada:** `main`  
 **Manifiesto:** `pyproject.toml`
 
@@ -42,7 +42,17 @@ No se identificó un único proveedor externo que sea obligatorio para todas las
 
 El repositorio contiene recursos locales, incluido `src/xlfr4n_osint/web/favicon.svg`. Solo se consideran originales de xLFr4n cuando su autoría y procedencia correspondan al titular. Cualquier icono, logotipo, fuente o recurso externo futuro deberá añadirse a este inventario.
 
-## 5. Mantenimiento
+## 5. Corte de la licencia MIT anterior
+
+Este repositorio llegó a publicarse bajo la licencia MIT. Ese otorgamiento **no se revoca** para la instantánea que ya se publicó con MIT, y tampoco se extiende a los commits posteriores.
+
+La última revisión cuyo archivo `LICENSE` es la MIT License es `9ea679881c0e020c4628d23c599242002101a552`, etiquetada `mit-final`. Ese archivo empieza por «MIT License» y «Copyright (c) 2026 xLFr4n». El commit siguiente, `e34289487be3e7bcb4b1dd1808d2f6e1d6a24266`, sustituyó ese texto por la reserva `LicenseRef-xLFr4n-Proprietary`. `main` usa esa reserva.
+
+Quien reutilice código tiene que identificar el commit. El árbol de `mit-final` sigue bajo MIT, con las condiciones de esa licencia, incluidos el aviso de copyright y la ausencia de garantía. El árbol actual no concede una licencia general: hace falta autorización previa y por escrito, como dice `LICENSE`. La MIT de la instantánea antigua no relicencia componentes de terceros que ya tuvieran su propia licencia, y la reserva nueva tampoco los relicencia.
+
+La etiqueta marca el corte. No borra forks, clones ni copias que ya circularan bajo MIT.
+
+## 6. Mantenimiento
 
 Cuando se añada una dependencia de ejecución, proveedor, API, acción CI o recurso externo, actualiza este archivo con versión, procedencia, licencia y condiciones relevantes. No asumas que los resultados de fuentes públicas pueden redistribuirse libremente.
 
@@ -83,6 +93,16 @@ No single external provider was identified as mandatory for all project features
 
 The repository contains local assets, including `src/xlfr4n_osint/web/favicon.svg`. They are treated as xLFr4n originals only where authorship and provenance belong to the rights holder. Any future external icon, logo, font or asset must be added to this inventory.
 
-## 5. Maintenance
+## 5. Cutoff of the former MIT license
+
+This repository was published under the MIT License. That grant **is not revoked** for the snapshot that was already published under MIT, and it does not extend to later commits.
+
+The last revision whose `LICENSE` file is the MIT License is `9ea679881c0e020c4628d23c599242002101a552`, tagged `mit-final`. That file begins with "MIT License" and "Copyright (c) 2026 xLFr4n". The next commit, `e34289487be3e7bcb4b1dd1808d2f6e1d6a24266`, replaced that text with the `LicenseRef-xLFr4n-Proprietary` reservation. `main` uses that reservation.
+
+Anyone reusing the code has to identify the commit. The `mit-final` tree remains under MIT, with that license's conditions, including the copyright notice and the disclaimer of warranty. The current tree grants no general license: prior written permission is required, as `LICENSE` says. The MIT grant on the old snapshot does not relicense third-party components that already had their own license, and the new reservation does not relicense them either.
+
+The tag marks the cutoff. It does not delete forks, clones or copies that were already circulating under MIT.
+
+## 6. Maintenance
 
 When adding a runtime dependency, provider, API, CI action or external asset, update this file with its version, provenance, license and relevant terms. Do not assume that results from public sources may be freely redistributed.
